@@ -1,0 +1,21 @@
+# Reference only — Railway does NOT read this file. Paste these into
+# Railway's Variables tab directly. Never put real secrets in this file
+# or commit them to git.
+
+# Anthropic
+ANTHROPIC_API_KEY=sk-ant-...
+CLAUDE_MODEL=claude-sonnet-4-6
+
+# Shared secret Retool (or anything else) must send as x-api-key on every request.
+# Generate your OWN new random value for this agent — don't reuse Wellington's or Auckland's.
+API_KEY=
+
+# Simpro BOP API — get the bearer token directly from BOP's own Simpro
+# instance (Setup > API), the same way we got Wellington's and Auckland's.
+# Company ID confirmed via Setup > Company: Kiwiseal BOP = 4.
+SIMPRO_BASE_URL=https://kiwisealroofing.simprosuite.com/api/v1.0/
+SIMPRO_BEARER_TOKEN=
+SIMPRO_COMPANY_ID=4
+
+# Service
+PORT=3003
